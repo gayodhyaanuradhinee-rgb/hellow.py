@@ -1,0 +1,3 @@
+# helo.py
+print("Hello! welcom to my first Github repository.")
+print("this scrip is part of my COE3200 assigment".)
